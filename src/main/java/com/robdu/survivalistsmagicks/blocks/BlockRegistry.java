@@ -29,7 +29,15 @@ public class BlockRegistry {
     public static final RegistryObject<PylonBlock> PYLON_WARMTH =
             BLOCKS.register("pylon/warmth", () ->
                     new IHateForgePotionPylonBlock(PYLON_PROPERTIES, EffectRegistry.WARMTH, "curse you fuck my life mod loader")
-                            .addPowerRequirement(Affinity.FIRE, 0.2f));
+                            .setAmplifier(5)
+                            .addPowerRequirement(Affinity.FIRE, 0.2F)
+                            .addPowerRequirement(Affinity.WIND, 0.2F));
+    public static final RegistryObject<PylonBlock> PYLON_COLD =
+            BLOCKS.register("pylon/cold", () ->
+                    new IHateForgePotionPylonBlock(PYLON_PROPERTIES, EffectRegistry.COLD, "loader mod life my fuck you curse")
+                            .setAmplifier(5)
+                            .addPowerRequirement(Affinity.WATER, 0.2F)
+                            .addPowerRequirement(Affinity.WIND, 0.2F));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

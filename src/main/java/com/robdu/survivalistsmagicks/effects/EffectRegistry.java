@@ -19,7 +19,7 @@ public class EffectRegistry {
     public static final RegistryObject<MobEffect> WARMTH = EFFECTS.register("warmth", () -> new SimpleAttributeEffect(MobEffectCategory.BENEFICIAL, 0xff5500, 1.0)
             .addAttributeModifier(AttributeRegistry.HEATING_TEMPERATURE.get(), "7aa2468f-04d0-492b-a69b-a966ed6f6233", 1.0, AttributeModifier.Operation.ADDITION));
 
-    public static final RegistryObject<MobEffect> COLD = EFFECTS.register("cold", () -> new SimpleAttributeEffect(MobEffectCategory.BENEFICIAL, 0xffffff, -1.0)
+    public static final RegistryObject<MobEffect> COLD = EFFECTS.register("cold", () -> new SimpleAttributeEffect(MobEffectCategory.BENEFICIAL, 0x03fcfc, -1.0)
             .addAttributeModifier(AttributeRegistry.COOLING_TEMPERATURE.get(), "1b087c01-850b-45e7-87fc-bcf6b81d2ea5", -1.0, AttributeModifier.Operation.ADDITION));
 
     public static void register(IEventBus eventBus) {

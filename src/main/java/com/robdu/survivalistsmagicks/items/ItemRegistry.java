@@ -1,6 +1,5 @@
 package com.robdu.survivalistsmagicks.items;
 
-import com.mna.api.items.MACreativeTabs;
 import com.mna.api.items.OffsetPlacerItem;
 import com.robdu.survivalistsmagicks.SurvivalistsMagicks;
 import com.robdu.survivalistsmagicks.blocks.BlockRegistry;
@@ -15,6 +14,9 @@ public class ItemRegistry {
 
     public static final RegistryObject<OffsetPlacerItem> PYLON_WARMTH = ITEMS.register("pylon/warmth", () ->
             new OffsetPlacerItem(BlockRegistry.PYLON_WARMTH.get(), new Item.Properties(), BlockRegistry.PYLON_WARMTH.get()::adjustPlacement));
+
+    public static final RegistryObject<OffsetPlacerItem> PYLON_COLD = ITEMS.register("pylon/cold", () ->
+            new OffsetPlacerItem(BlockRegistry.PYLON_COLD.get(), new Item.Properties(), BlockRegistry.PYLON_COLD.get()::adjustPlacement));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

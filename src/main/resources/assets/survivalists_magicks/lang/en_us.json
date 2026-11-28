@@ -18,5 +18,6 @@
   "effect.survivalists_magicks.cold": "Cold",
   "effect.survivalists_magicks.warmth": "Warmth",
 
-  "block.survivalists_magicks.pylon.warmth": "Pylon: Warmth"
+  "block.survivalists_magicks.pylon.warmth": "Pylon: Warmth",
+  "block.survivalists_magicks.pylon.cold": "Pylon: Cold"
 }

@@ -60,6 +60,7 @@ public class SurvivalistsMagicks
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTab() == MACreativeTabs.GENERAL) {
             event.accept(ItemRegistry.PYLON_WARMTH);
+            event.accept(ItemRegistry.PYLON_COLD);
         }
     }
 

@@ -14,7 +14,8 @@ public class TileRegistry {
     public static final RegistryObject<BlockEntityType<IHateForgePotionPylonTile>> POTION_PYLON =
             TILES.register("potion_pylon",
                     () -> BlockEntityType.Builder.of(IHateForgePotionPylonTile::new,
-                            BlockRegistry.PYLON_WARMTH.get()).build(null));
+                            BlockRegistry.PYLON_WARMTH.get(),
+                            BlockRegistry.PYLON_COLD.get()).build(null));
 
     public static void register(IEventBus modEventBus) {
         TILES.register(modEventBus);
