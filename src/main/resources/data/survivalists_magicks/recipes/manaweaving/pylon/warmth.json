@@ -1,0 +1,22 @@
+{
+  "type": "mna:manaweaving-recipe",
+  "tier": 3,
+  "output": "survivalists_magicks:pylon/warmth",
+  "items": [
+    "mna:rune_aura",
+    "mna:rune_projection",
+    "mna:rune_fire",
+    "mna:rune_ritual_metal",
+    "mna:rune_ritual_metal",
+    "mna:rune_ritual_metal",
+    "mna:pylon/inert",
+    "mna:ritual_focus_greater",
+    "legendarysurvivaloverhaul:sun_fern_gold_leaf"
+  ],
+  "patterns": [
+    "mna:knot4",
+    "mna:bolt",
+    "mna:knot3"
+  ]
+}
+

@@ -85,5 +85,53 @@
       }
     ]
   },
+  "Pylon: Warmth": {
+    "index": 0,
+    "category": "artifice",
+    "sections": [
+      {
+        "type": "title",
+        "value": "Pylon: Warmth"
+      },
+      {
+        "type": "text",
+        "json": [
+          {
+            "text": "WIP"
+          }
+        ]
+      }
+    ],
+    "related_recipes": [
+      {
+        "type": "manaweaving_altar",
+        "location": "survivalists_magicks:manaweaving/pylon/warmth"
+      }
+    ]
+  },
+  "Pylon: Cold": {
+    "index": 0,
+    "category": "artifice",
+    "sections": [
+      {
+        "type": "title",
+        "value": "Pylon: Cold"
+      },
+      {
+        "type": "text",
+        "json": [
+          {
+            "text": "WIP"
+          }
+        ]
+      }
+    ],
+    "related_recipes": [
+      {
+        "type": "manaweaving_altar",
+        "location": "survivalists_magicks:manaweaving/pylon/cold"
+      }
+    ]
+  },
   "version": "1.0"
 }
