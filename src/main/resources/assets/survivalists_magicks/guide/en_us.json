@@ -97,7 +97,28 @@
         "type": "text",
         "json": [
           {
-            "text": "WIP"
+            "text": "This pylon will consume small amounts of "
+          },
+          {
+            "text": "Fire and Wind Eldrin Power",
+            "color": "dark_purple"
+          },
+          {
+            "text": " to apply an "
+          },
+          {
+            "text": "effect that helps targets warm themselves up",
+            "color": "blue"
+          },
+          {
+            "text": " to affected targets within a configurable range.\n\nThe range is either a radius centred on the pylon or can be specified by two "
+          },
+          {
+            "text": "Runes of Marking",
+            "color": "blue"
+          },
+          {
+            "text": ". It can also be toggled to only affect factions that are allied with my own."
           }
         ]
       }
@@ -121,7 +142,28 @@
         "type": "text",
         "json": [
           {
-            "text": "WIP"
+            "text": "This pylon will consume small amounts of "
+          },
+          {
+            "text": "Water and Wind Eldrin Power",
+            "color": "dark_purple"
+          },
+          {
+            "text": " to apply an "
+          },
+          {
+            "text": "effect that helps targets cool themselves down",
+            "color": "blue"
+          },
+          {
+            "text": " to affected targets within a configurable range.\n\nThe range is either a radius centred on the pylon or can be specified by two "
+          },
+          {
+            "text": "Runes of Marking",
+            "color": "blue"
+          },
+          {
+            "text": ". It can also be toggled to only affect factions that are allied with my own."
           }
         ]
       }
