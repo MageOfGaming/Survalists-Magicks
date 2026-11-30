@@ -1,0 +1,15 @@
+[
+  {
+    "effects": [
+      {
+        "amplifier": 0,
+        "chance": 1.0,
+        "duration": 1200,
+        "effect": "legendarysurvivaloverhaul:hot_drink"
+      }
+    ],
+    "hydration": 5,
+    "properties": {},
+    "saturation": 3.0
+  }
+]
