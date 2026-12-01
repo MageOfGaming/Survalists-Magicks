@@ -10,6 +10,7 @@ import com.robdu.survivalistsmagicks.effects.EffectFrostShield;
 import com.robdu.survivalistsmagicks.effects.EffectRegistry;
 import com.robdu.survivalistsmagicks.spells.ComponentFrostShield;
 import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.Entity;
@@ -28,34 +29,45 @@ import java.util.UUID;
 @Mod.EventBusSubscriber(modid = SurvivalistsMagicks.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
 public class GeneralEventHandler {
 
-    //TODO: Eventually Clean this up
+    //This method subscribed to the LivingDamageEvent is used to give Shield buffs such as Frost Mantle or Flame cloak -
+    //Their expected functionality.
     @SubscribeEvent
-    public static void onLivingDamage(LivingDamageEvent event) {
-        MobEffectInstance frost_shield = event.getEntity().getEffect(EffectRegistry.FROST_SHIELD.get());
-        boolean reduce = !event.getSource().is(DamageTypeTags.BYPASSES_INVULNERABILITY) && !event.getSource().is(DamageTypeTags.IS_FALL) && !event.getSource().is(DamageTypes.IN_WALL) && !event.getSource().is(DamageTypes.STARVE) && !event.getSource().is(DamageTypeTags.IS_DROWNING) && !event.getSource().is(DamageTypes.CRAMMING) && !event.getSource().is(DamageTypeTags.BYPASSES_RESISTANCE);
+    public static void onShieldDamaged(LivingDamageEvent event) {
+        DamageSource damageSource = event.getSource();
+        LivingEntity damagedLivingEntity = event.getEntity();
+        MobEffectInstance frostShield = damagedLivingEntity.getEffect(EffectRegistry.FROST_SHIELD.get());
 
-        if (event.getSource().is(DamageTypeTags.IS_FREEZING) && frost_shield != null && reduce) {
-            float reduction = event.getAmount() * 0.1F * (float) (frost_shield.getAmplifier() + 1);
+        //List of damage types to not be reduced by diverse Shield Effects such as Frost Mantle & Flame Cloak.
+        boolean toNotReduceDamage = !damageSource
+                .is(DamageTypeTags.BYPASSES_INVULNERABILITY) && !damageSource
+                .is(DamageTypeTags.IS_FALL) && !damageSource
+                .is(DamageTypes.IN_WALL) && !damageSource
+                .is(DamageTypes.STARVE) && !damageSource
+                .is(DamageTypeTags.IS_DROWNING) && !damageSource
+                .is(DamageTypes.CRAMMING) && !damageSource
+                .is(DamageTypeTags.BYPASSES_RESISTANCE);
+
+        //Reduce incoming frost damage by a set amount multiplied by the amplifier of the frost mantle effect.
+        if (damageSource.is(DamageTypeTags.IS_FREEZING) && frostShield != null && toNotReduceDamage) {
+            float reduction = event.getAmount() * 0.1F * (float) (frostShield.getAmplifier() + 1);
             event.setAmount(event.getAmount() - reduction);
         }
 
-        Entity source = event.getSource().getEntity();
-        LivingEntity living;
+        Entity attacker = damageSource.getEntity();
 
-        if (source != null && source instanceof LivingEntity) {
+        //Should the Attacker be a close by LivingEntity such as a Mob like a zombie, do some slight Retaliation Damage -
+        //By the Amplifier plus 1 multiplied by 2, multiplied again by the general Damage Multiplier in MnA's config -
+        //Default is: 1.0
+        if (attacker instanceof LivingEntity sourceLiving) {
+            if (attacker != event.getEntity()) {
 
-            LivingEntity sourceLiving = (LivingEntity) source;
-
-            if (source != event.getEntity()) {
-
-                living = event.getEntity();
-                double dist = living.distanceToSqr(sourceLiving);
-                boolean retaliate = dist <= 25.0;
+                double distance = damagedLivingEntity.distanceToSqr(sourceLiving);
+                boolean retaliate = distance <= 25.0;
 
                 float pct;
 
-                if (frost_shield != null && retaliate) {
-                    pct = (float)((frost_shield.getAmplifier() + 1) * 2);
+                if (frostShield != null && retaliate) {
+                    pct = (float)((frostShield.getAmplifier() + 1) * 2);
                     sourceLiving.hurt(sourceLiving.damageSources().freeze(), pct * GeneralConfig.getDamageMultiplier());
                 }
             }
@@ -107,10 +119,12 @@ public class GeneralEventHandler {
     @SubscribeEvent
     public static void onShieldApply(ComponentApplyingEvent event) {
         if (event.getTarget().getLivingEntity() instanceof Player player) {
+            //player.sendSystemMessage(Component.literal("test"));
             AttributeMap attributes = player.getAttributes();
 
             event.getContext().getSpell().getComponents().forEach(component -> {
                 if (component.getPart() instanceof ComponentFrostShield) {
+                    //player.sendSystemMessage(Component.literal("test2"));
 
                     float magnitude = component.getValue(Attribute.LESSER_MAGNITUDE);
 
