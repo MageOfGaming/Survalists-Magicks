@@ -1,0 +1,14 @@
+[
+  {
+    "properties": {
+      "is_emitting_light": "true"
+    },
+    "temperature": 4.0
+  },
+  {
+    "properties": {
+      "has_passive_heat": "false"
+    },
+    "temperature": 0.0
+  }
+]
