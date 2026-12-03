@@ -35,7 +35,28 @@
         "type": "text",
         "json": [
           {
-            "text": "The scorching rays of the summer sun have taken a toll on my body and mind; thus, I have devised an incantation capable of rapidly dissipating heat from my body into the surrounding area. \n\nI have achieved this by modifying an existing frost spell, which means there is to be had a bit of caution unless I want to contract frostbite; it will also not decrease my body's natural heat conduction "
+            "text": "The scorching rays of the summer sun have taken a toll on my body and mind; thus, I have devised an incantation capable of "
+          },
+          {
+            "text": "rapidly dissipating heat from my body ",
+            "color": "dark_purple"
+          },
+          {
+            "text": "into the surrounding area. \n\nI have achieved this by modifying an existing frost spell, which means there is to be had a bit of "
+          },
+          {
+            "text": "caution unless I want to contract frostbite",
+            "color": "dark_purple"
+          },
+          {
+            "text": "; it will also "
+          },
+          {
+            "text": "not decrease my body's natural heat conduction",
+            "color": "dark_purple"
+          },
+          {
+            "text": "."
           }
         ]
       }
@@ -172,6 +193,80 @@
       {
         "type": "manaweaving_altar",
         "location": "survivalists_magicks:manaweaving/pylon/cold"
+      }
+    ]
+  },
+  "Component: Flame Cloak": {
+    "index": "2",
+    "category": "sorcery",
+    "sections": [
+      {
+        "type": "title",
+        "value": "Flame Cloak"
+      },
+      {
+        "type": "text",
+        "json": [
+          {
+            "text": "One of the first things that the demons have taught me is their classic cloak of fire. By surrounding myself with this fire I not only "
+          },
+          {
+            "text": "reduce incoming flame attacks",
+            "color": "dark_purple"
+          },
+          {
+            "text": " but "
+          },
+          {
+            "text": "also retaliate with fire",
+            "color": "dark_purple"
+          },
+          {
+            "text": " against those who are foolish enough to attack me at close range.\n\nThis can only be crafted by those allied with the "
+          },
+          {
+            "text": "Demons of the Nether",
+            "color": "dark_red"
+          },
+          {
+            "text": "."
+          }
+        ]
+      },
+      {
+        "type": "title",
+        "value": "Addendum:"
+      },
+      {
+        "type": "text",
+        "json": [
+          {
+            "text": "Such "
+          },
+          {
+            "text": "radiating energies ",
+            "color": "dark_purple"
+          },
+          {
+            "text": "coming from this incantation "
+          },
+          {
+            "text": "are sure to "
+          },
+          {
+            "text": "help keep me warm in the cold",
+            "color": "dark_purple"
+          },
+          {
+            "text": "."
+          }
+        ]
+      }
+    ],
+    "related_recipes": [
+      {
+        "type": "spell_part",
+        "location": "mna:components/fire_shield"
       }
     ]
   },
