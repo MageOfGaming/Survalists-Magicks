@@ -11,7 +11,31 @@
         "type": "text",
         "json": [
           {
-            "text": "With my arcane prowess growing each day, I am becoming more and more annoyed by the minor nuisances of life; thus, I have devised an incantation capable of spending my body warmth even in the deepest of winters and iciest of deserts. \n\nI have achieved this by modifying an existing fire affinity spell, which means there is to be had a bit of caution when using this new device; it will also not enhance my capabilities of keeping that warmth. If I don't take the right precautions, it will disperse just as fast as everything else"
+            "text": "With my arcane prowess growing each day, I am becoming more and more annoyed by the minor nuisances of life; \n\nthus, I have devised an incantation capable of"
+          },
+          {
+            "text": " spending my body warmth even in the deepest of winters and iciest of deserts",
+            "color": "dark_purple"
+          },
+          {
+            "text": "."
+          },
+          {
+            "text": " \n\nI have achieved this by modifying an existing "
+          },
+          {
+            "text": "fire affinity",
+            "color": "blue"
+          },
+          {
+            "text": " spell, which means there is to be had a bit of "
+          },
+          {
+            "text": "caution unless I want to give myself a heatstroke",
+            "color": "dark_purple"
+          },
+          {
+            "text": "; it also won't enhance my capabilities of keeping that warmth. So if I don't take the right precautions, it'll disperse quickly again."
           }
         ]
       }
@@ -42,7 +66,17 @@
             "color": "dark_purple"
           },
           {
-            "text": "into the surrounding area. \n\nI have achieved this by modifying an existing frost spell, which means there is to be had a bit of "
+            "text": "into the surrounding area. \n\nI have achieved this by modifying an existing "
+          },
+          {
+            "text": "frost",
+            "color": "blue"
+          },
+          {
+            "text": " spell"
+          },
+          {
+            "text": ", which means there is to be had a bit of "
           },
           {
             "text": "caution unless I want to contract frostbite",
